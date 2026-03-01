@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-color: black;
+}
+h1
+{
+    color: rgb(252, 32, 32);
+     margin: 20px;
+    padding: 20px;
+    background-color: aqua;
+    font-family: "Saira", sans-serif;
+}
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+h2
+ {
+    color: rgb(70, 119, 184);
+    margin: 20px;
+    padding: 20px;
+    background-color: bisque;
+font-family: "Roboto Mono", monospace;
+ }
+ @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+ h3{
+    color: aqua;
+     margin: 20px;
+    padding: 20px;
+    background-color: blueviolet;
+    font-family: "Oswald", sans-serif;
+ }
+ @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Oswald:wght@200..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+ h4{
+    color: rgb(219, 216, 175);
+     margin: 20px;
+    padding: 20px;
+    background-color: rgb(28, 141, 24);
+    font-family: "Archivo Black", sans-serif;
+ }
